@@ -1,119 +1,119 @@
 {
-  "epoch": "2026-11-22",
-  "data_end": "2026-11-21",
+  "epoch": "2026-12-03",
+  "data_end": "2026-12-02",
   "days": 180,
-  "cohort_contacts": 3099,
+  "cohort_contacts": 3123,
   "funnel": {
     "7": {
-      "v": 8,
-      "c": 3,
-      "l": 3,
+      "v": 14,
+      "c": 5,
+      "l": 4,
       "m": 0,
       "s": 0,
-      "n": 8
+      "n": 14
     },
     "30": {
-      "v": 18,
-      "c": 7,
-      "l": 7,
+      "v": 39,
+      "c": 12,
+      "l": 11,
       "m": 0,
       "s": 0,
-      "n": 18
+      "n": 39
     },
     "90": {
-      "v": 242,
-      "c": 96,
-      "l": 82,
+      "v": 212,
+      "c": 86,
+      "l": 71,
       "m": 2,
       "s": 0,
-      "n": 242
+      "n": 212
     },
     "180": {
-      "v": 577,
-      "c": 290,
-      "l": 237,
+      "v": 543,
+      "c": 250,
+      "l": 211,
       "m": 4,
       "s": 1,
-      "n": 578
+      "n": 544
     }
   },
   "sources": {
     "付费广告（聚合）": {
       "source": "付费广告（聚合）",
-      "total": 11246,
-      "lead": 1944,
-      "pre": 2597,
-      "mql": 432,
-      "sql": 29,
+      "total": 11442,
+      "lead": 1930,
+      "pre": 2683,
+      "mql": 436,
+      "sql": 30,
       "l2m": 9.5,
-      "m2s": 6.7,
-      "ts": "2026-11-22 17:50"
+      "m2s": 6.9,
+      "ts": "2026-12-03 11:13"
     },
     "付费搜索 PAID_SEARCH": {
       "source": "付费搜索 PAID_SEARCH",
-      "total": 3099,
-      "lead": 697,
-      "pre": 784,
+      "total": 3123,
+      "lead": 698,
+      "pre": 806,
       "mql": 153,
       "sql": 18,
-      "l2m": 10.3,
+      "l2m": 10.2,
       "m2s": 11.8,
-      "ts": "2026-11-22 17:51"
+      "ts": "2026-12-03 11:13"
     },
     "付费社媒 PAID_SOCIAL": {
       "source": "付费社媒 PAID_SOCIAL",
-      "total": 8147,
-      "lead": 1247,
-      "pre": 1813,
-      "mql": 279,
-      "sql": 11,
+      "total": 8319,
+      "lead": 1232,
+      "pre": 1879,
+      "mql": 283,
+      "sql": 12,
       "l2m": 9.1,
-      "m2s": 3.9,
-      "ts": "2026-11-22 17:51"
+      "m2s": 4.2,
+      "ts": "2026-12-03 11:14"
     },
     "线下导入 OFFLINE": {
       "source": "线下导入 OFFLINE",
-      "total": 26963,
-      "lead": 6237,
-      "pre": 4160,
-      "mql": 7003,
-      "sql": 372,
-      "l2m": 67.4,
+      "total": 29544,
+      "lead": 8599,
+      "pre": 4277,
+      "mql": 7048,
+      "sql": 376,
+      "l2m": 54.7,
       "m2s": 5.3,
-      "ts": "2026-11-22 17:51"
+      "ts": "2026-12-03 11:14"
     },
     "自然搜索 ORGANIC_SEARCH": {
       "source": "自然搜索 ORGANIC_SEARCH",
-      "total": 1416,
-      "lead": 254,
-      "pre": 590,
-      "mql": 139,
-      "sql": 13,
-      "l2m": 16.5,
-      "m2s": 9.4,
-      "ts": "2026-11-22 17:51"
+      "total": 1436,
+      "lead": 259,
+      "pre": 605,
+      "mql": 138,
+      "sql": 14,
+      "l2m": 16.0,
+      "m2s": 10.1,
+      "ts": "2026-12-03 11:14"
     },
     "直接流量 DIRECT_TRAFFIC": {
       "source": "直接流量 DIRECT_TRAFFIC",
-      "total": 1653,
-      "lead": 227,
-      "pre": 648,
+      "total": 1680,
+      "lead": 228,
+      "pre": 668,
       "mql": 102,
       "sql": 8,
-      "l2m": 11.7,
+      "l2m": 11.4,
       "m2s": 7.8,
-      "ts": "2026-11-22 17:52"
+      "ts": "2026-12-03 11:14"
     },
     "推荐流量 REFERRALS": {
       "source": "推荐流量 REFERRALS",
-      "total": 96,
+      "total": 97,
       "lead": 10,
-      "pre": 50,
+      "pre": 51,
       "mql": 2,
       "sql": 0,
       "l2m": 3.3,
       "m2s": 0.0,
-      "ts": "2026-11-22 17:52"
+      "ts": "2026-12-03 11:14"
     }
   },
   "deals": {
@@ -129,29 +129,17 @@
   "top_campaigns": [
     {
       "n": "丁腈手套-北美",
-      "lead": 26,
-      "pre": 25,
+      "lead": 25,
+      "pre": 24,
       "mql": 1,
       "sql": 0
     },
     {
       "n": "intco_medical_pe_gloves",
-      "lead": 23,
+      "lead": 24,
+      "pre": 24,
       "mql": 0,
       "sql": 0
-    },
-    {
-      "n": "gloves_brand",
-      "lead": 20,
-      "mql": 0,
-      "sql": 0
-    },
-    {
-      "n": "gloves_eur",
-      "lead": 19,
-      "pre": 16,
-      "mql": 1,
-      "sql": 1
     },
     {
       "n": "nitrile-indonesia",
@@ -161,40 +149,51 @@
       "sql": 0
     },
     {
-      "n": "gloves_africa",
-      "lead": 14,
-      "pre": 13,
+      "n": "gloves_brand",
+      "lead": 17,
+      "pre": 15,
       "mql": 0,
       "sql": 0
     },
     {
-      "n": "gloves_africa",
+      "n": "gloves_eur",
       "lead": 14,
-      "mql": 0,
-      "sql": 0
+      "pre": 13,
+      "mql": 1,
+      "sql": 1
     },
     {
       "n": "medical gloves/小b端",
       "lead": 14,
+      "pre": 12,
       "mql": 0,
       "sql": 0
     },
     {
-      "n": "intco_medical_non-woven",
-      "lead": 10,
+      "n": "gloves_africa",
+      "lead": 12,
+      "pre": 11,
       "mql": 0,
       "sql": 0
     },
     {
-      "n": "gloves_middleeast",
-      "lead": 10,
+      "n": "gloves_crm",
+      "lead": 9,
       "pre": 9,
       "mql": 0,
       "sql": 0
     },
     {
-      "n": "gloves_asia",
-      "lead": 9,
+      "n": "gloves_middleeast",
+      "lead": 8,
+      "pre": 7,
+      "mql": 0,
+      "sql": 0
+    },
+    {
+      "n": "gloves_brand_competition",
+      "lead": 7,
+      "pre": 6,
       "mql": 0,
       "sql": 0
     }
