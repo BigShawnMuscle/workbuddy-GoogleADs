@@ -13,22 +13,22 @@
  "gloves": {
   "name": "Intco_Gloves_EN_20240222",
   "cid": "4469410060",
-  "impr": 484875,
-  "clicks": 5514,
-  "spend": 44296.18,
-  "conv": 62,
-  "rows": 309,
-  "camps": 29,
+  "impr": 522967,
+  "clicks": 7304,
+  "spend": 85611.76,
+  "conv": 149,
+  "rows": 578,
+  "camps": 28,
   "cur": "CNY"
  },
  "medical": {
   "name": "Intco_Medical_EN_20251031",
   "cid": "8529881574",
-  "impr": 45676,
-  "clicks": 1241,
-  "spend": 4475.7,
-  "conv": 1,
-  "rows": 87,
+  "impr": 842283,
+  "clicks": 39208,
+  "spend": 22075.85,
+  "conv": 98.52,
+  "rows": 250,
   "camps": 10,
   "cur": "CNY"
  },
@@ -51,7 +51,7 @@
   "spend": 0,
   "conv": 0,
   "rows": 0,
-  "camps": 11,
+  "camps": 2,
   "cur": "CNY"
  }
 }
