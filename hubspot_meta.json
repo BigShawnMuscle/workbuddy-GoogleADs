@@ -1,119 +1,119 @@
 {
-  "epoch": "2026-12-30",
-  "data_end": "2026-12-29",
+  "epoch": "2026-12-31",
+  "data_end": "2026-12-30",
   "days": 180,
   "cohort_contacts": 3118,
   "funnel": {
     "7": {
       "v": 13,
-      "c": 7,
-      "l": 7,
+      "c": 6,
+      "l": 5,
       "m": 0,
       "s": 0,
       "n": 13
     },
     "30": {
-      "v": 58,
-      "c": 25,
-      "l": 21,
+      "v": 56,
+      "c": 24,
+      "l": 19,
       "m": 1,
       "s": 0,
-      "n": 58
+      "n": 56
     },
     "90": {
-      "v": 132,
-      "c": 53,
-      "l": 42,
+      "v": 128,
+      "c": 48,
+      "l": 38,
       "m": 1,
       "s": 0,
-      "n": 132
+      "n": 128
     },
     "180": {
-      "v": 493,
-      "c": 205,
-      "l": 173,
+      "v": 492,
+      "c": 203,
+      "l": 171,
       "m": 4,
       "s": 0,
-      "n": 494
+      "n": 493
     }
   },
   "sources": {
     "付费广告（聚合）": {
       "source": "付费广告（聚合）",
-      "total": 11815,
-      "lead": 2002,
-      "pre": 2837,
+      "total": 11817,
+      "lead": 1998,
+      "pre": 2842,
       "mql": 325,
       "sql": 21,
       "l2m": 6.7,
       "m2s": 6.5,
-      "ts": "2026-12-30 09:19"
+      "ts": "2026-12-31 09:19"
     },
     "付费搜索 PAID_SEARCH": {
       "source": "付费搜索 PAID_SEARCH",
       "total": 3118,
-      "lead": 707,
-      "pre": 817,
+      "lead": 703,
+      "pre": 820,
       "mql": 129,
       "sql": 14,
       "l2m": 8.5,
       "m2s": 10.9,
-      "ts": "2026-12-30 09:19"
+      "ts": "2026-12-31 09:19"
     },
     "付费社媒 PAID_SOCIAL": {
       "source": "付费社媒 PAID_SOCIAL",
-      "total": 8697,
+      "total": 8699,
       "lead": 1295,
-      "pre": 2020,
+      "pre": 2022,
       "mql": 196,
       "sql": 7,
       "l2m": 5.9,
       "m2s": 3.6,
-      "ts": "2026-12-30 09:19"
+      "ts": "2026-12-31 09:19"
     },
     "线下导入 OFFLINE": {
       "source": "线下导入 OFFLINE",
-      "total": 36341,
-      "lead": 15555,
-      "pre": 4399,
-      "mql": 6593,
+      "total": 36370,
+      "lead": 15556,
+      "pre": 4419,
+      "mql": 6595,
       "sql": 354,
       "l2m": 33.0,
       "m2s": 5.4,
-      "ts": "2026-12-30 09:19"
+      "ts": "2026-12-31 09:19"
     },
     "自然搜索 ORGANIC_SEARCH": {
       "source": "自然搜索 ORGANIC_SEARCH",
       "total": 1436,
-      "lead": 265,
-      "pre": 611,
+      "lead": 263,
+      "pre": 613,
       "mql": 122,
       "sql": 13,
       "l2m": 13.9,
       "m2s": 10.7,
-      "ts": "2026-12-30 09:19"
+      "ts": "2026-12-31 09:19"
     },
     "直接流量 DIRECT_TRAFFIC": {
       "source": "直接流量 DIRECT_TRAFFIC",
-      "total": 1698,
-      "lead": 238,
-      "pre": 692,
+      "total": 1699,
+      "lead": 236,
+      "pre": 695,
       "mql": 82,
       "sql": 7,
       "l2m": 8.8,
       "m2s": 8.5,
-      "ts": "2026-12-30 09:19"
+      "ts": "2026-12-31 09:19"
     },
     "推荐流量 REFERRALS": {
       "source": "推荐流量 REFERRALS",
-      "total": 106,
+      "total": 107,
       "lead": 12,
-      "pre": 56,
+      "pre": 57,
       "mql": 3,
       "sql": 0,
-      "l2m": 4.4,
+      "l2m": 4.3,
       "m2s": 0.0,
-      "ts": "2026-12-30 09:19"
+      "ts": "2026-12-31 09:20"
     }
   },
   "deals": {
@@ -149,15 +149,15 @@
       "sql": 0
     },
     {
-      "n": "medical gloves/小b端",
+      "n": "gloves_brand",
       "lead": 14,
-      "pre": 12,
+      "pre": 11,
       "mql": 0,
       "sql": 0
     },
     {
-      "n": "gloves_brand",
-      "lead": 14,
+      "n": "medical gloves/小b端",
+      "lead": 13,
       "pre": 11,
       "mql": 0,
       "sql": 0
@@ -172,19 +172,19 @@
     {
       "n": "gloves_crm",
       "lead": 10,
-      "pre": 9,
-      "mql": 0,
-      "sql": 0
-    },
-    {
-      "n": "gloves_brand_competition",
-      "lead": 8,
-      "pre": 7,
+      "pre": 10,
       "mql": 0,
       "sql": 0
     },
     {
       "n": "gloves_eur",
+      "lead": 7,
+      "pre": 7,
+      "mql": 0,
+      "sql": 0
+    },
+    {
+      "n": "gloves_brand_competition",
       "lead": 7,
       "pre": 7,
       "mql": 0,
